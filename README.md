@@ -94,3 +94,6 @@ Table reviews {
   comment text
   review_date timestamp
 }
+```
+
+<img width="1283" height="850" alt="ER-диаграмма" src="https://github.com/user-attachments/assets/4d8deca7-2450-4161-99ee-9b3e74d738c5" />
